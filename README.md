@@ -12,7 +12,6 @@
 
 <img src="screenshots/tower.jpg" width="19%" alt="타워">
 <img src="screenshots/shelf.jpg" width="19%" alt="책장">
-<img src="screenshots/album.jpg" width="19%" alt="앨범 기록">
 <img src="screenshots/topster.jpg" width="19%" alt="탑스터">
 <img src="screenshots/season.jpg" width="19%" alt="계절 결산">
 
