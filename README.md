@@ -8,7 +8,7 @@
 
 <a href="https://apps.apple.com/kr/app/id6787848281"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ko-kr" alt="App Store에서 다운로드" height="48"></a>
 
-<br><br>
+<br>
 
 <img src="screenshots/tower.jpg" width="19%" alt="타워">
 <img src="screenshots/shelf.jpg" width="19%" alt="책장">
@@ -28,12 +28,10 @@
 
 ## 기술 스택
 
-| | |
-|---|---|
-| 앱 | Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 |
-| 네이티브 | Capacitor 8 (iOS) |
-| 백엔드 | Supabase (Auth · Postgres · RLS · Storage) |
-| 호스팅 | Vercel |
-| 음반 데이터 | Deezer API |
+- **앱** — Next.js 16 · React 19 · TypeScript · Tailwind CSS 4
+- **네이티브** — Capacitor 8 (iOS)
+- **백엔드** — Supabase (Auth · Postgres · RLS · Storage)
+- **호스팅** — Vercel
+- **음반 데이터** — Deezer API
 
 <sub>소스 코드는 비공개입니다.</sub>
