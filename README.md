@@ -8,7 +8,6 @@
 
 <p align="center">
   <a href="https://apps.apple.com/kr/app/id6787848281"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ko-kr" alt="App Store에서 다운로드" height="44" /></a>&nbsp;
-  <a href="https://eumjeok.vercel.app"><img src=".github/readme/btn-web.svg" height="44" alt="웹에서 바로 쓰기" /></a>&nbsp;
   <img src=".github/readme/btn-android.svg" height="44" alt="Android 준비 중" />
 </p>
 
@@ -21,7 +20,6 @@
 | 항목 | 내용 |
 | :--- | :--- |
 | **App Store** | [**차곡차곡 (iOS)**](https://apps.apple.com/kr/app/id6787848281) 정식 출시 |
-| **웹 앱** | [**eumjeok.vercel.app**](https://eumjeok.vercel.app) — 설치 없이 브라우저에서 바로 기록·동기화 |
 | **Google Play** | Android (`Capacitor 8`) 준비 중 |
 | **핵심 기능** | 기간별 타워 · 책장 · 앨범/트랙 리뷰 · 다중 탑스터(3×3~6×6) · 디깅 잔디 · 계절 결산 · 익명 평균 & 공개 한줄평 |
 | **동기화 · 무결성** | 게스트 로컬 저장 ↔ 클라우드 자동 병합 · 조건부 저장 RPC · 초안 충돌 보호 |
@@ -79,7 +77,7 @@
 
 | 계층 | 구성 |
 | :--- | :--- |
-| **앱 · 웹** | Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · Pretendard |
+| **앱 UI** | Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4 · Pretendard |
 | **네이티브** | Capacitor 8 (iOS · Android) |
 | **백엔드 · DB** | Supabase (Apple · Google Auth · Postgres · RLS · RPC · Storage) |
 | **API · 호스팅** | Vercel · Deezer API |
