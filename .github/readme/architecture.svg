@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 280" width="860" height="280" role="img" aria-label="차곡차곡 앱·동기화 아키텍처">
+  <title>차곡차곡 앱·동기화 아키텍처</title>
+  <defs>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#18181B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#B45309" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#A1A1AA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <style>
+      .font { font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Segoe UI", sans-serif; }
+      .title { font-size: 13.5px; font-weight: 700; fill: #18181B; }
+      .title-white { font-size: 14px; font-weight: 700; fill: #FAFAFA; }
+      .sub { font-size: 11px; font-weight: 400; fill: #71717A; }
+      .sub-amber { font-size: 11px; font-weight: 600; fill: #FBBF24; }
+      .sub-light { font-size: 10.5px; font-weight: 400; fill: #D4D4D8; }
+      .label { font-size: 10px; font-weight: 500; fill: #71717A; }
+      .label-amber { font-size: 10.5px; font-weight: 600; fill: #B45309; }
+    </style>
+  </defs>
+
+  <!-- Clean white canvas so it stays crisp on both GitHub light & dark modes -->
+  <rect x="0.5" y="0.5" width="859" height="279" rx="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- Node 1: Clients -->
+  <rect x="20" y="26" width="148" height="84" rx="12" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.4"/>
+  <text x="94" y="54" text-anchor="middle" class="font title">Web · iOS · Android</text>
+  <text x="94" y="74" text-anchor="middle" class="font sub">Next.js 16 · Capacitor 8</text>
+  <text x="94" y="92" text-anchor="middle" class="font sub">게스트 / 로그인 경로</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="168" y1="68" x2="220" y2="68" stroke="#18181B" stroke-width="1.6" marker-end="url(#arrow-ink)"/>
+  <text x="195" y="57" text-anchor="middle" class="font label">API · 검색</text>
+
+  <!-- Node 2: Sync & Vercel API (Hero Dark Zinc + Amber) -->
+  <rect x="224" y="20" width="184" height="96" rx="14" fill="#18181B"/>
+  <text x="316" y="51" text-anchor="middle" class="font title-white">동기화 · Vercel API</text>
+  <text x="316" y="72" text-anchor="middle" class="font sub-amber">낙관적 업데이트 · 롤백</text>
+  <text x="316" y="92" text-anchor="middle" class="font sub-light">Deezer 프록시 · 계정 API</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="408" y1="68" x2="460" y2="68" stroke="#18181B" stroke-width="1.6" marker-end="url(#arrow-ink)"/>
+  <text x="435" y="57" text-anchor="middle" class="font label">RPC · RLS</text>
+
+  <!-- Node 3: Supabase -->
+  <rect x="464" y="26" width="158" height="84" rx="12" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.4"/>
+  <text x="543" y="54" text-anchor="middle" class="font title">Supabase</text>
+  <text x="543" y="74" text-anchor="middle" class="font sub">Postgres · Auth · Storage</text>
+  <text x="543" y="92" text-anchor="middle" class="font sub">조건부 저장 · 교차 병합</text>
+
+  <!-- Split Arrows 3 -> 4a and 3 -> 4b -->
+  <path d="M 622 54 C 644 54, 644 41, 666 41" fill="none" stroke="#A1A1AA" stroke-width="1.5" marker-end="url(#arrow-muted)"/>
+  <path d="M 622 82 C 644 82, 644 95, 666 95" fill="none" stroke="#B45309" stroke-width="1.7" marker-end="url(#arrow-amber)"/>
+
+  <!-- Node 4a: Personal Library -->
+  <rect x="670" y="18" width="170" height="46" rx="11" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.4"/>
+  <text x="755" y="38" text-anchor="middle" class="font title">개인 보관함</text>
+  <text x="755" y="54" text-anchor="middle" class="font sub">타워 · 탑스터 · 좋아요 · 찜</text>
+
+  <!-- Node 4b: Public Ratings Highlight (Amber tint) -->
+  <rect x="670" y="72" width="170" height="46" rx="11" fill="#FFFBEB" stroke="#B45309" stroke-width="1.5"/>
+  <text x="755" y="92" text-anchor="middle" class="font title">앨범 평가 공개</text>
+  <text x="755" y="108" text-anchor="middle" class="font label-amber">익명 평균 · 공개 한줄평</text>
+
+  <!-- Dashed connector: Local storage & drafts -> Sync -->
+  <path d="M 149 176 L 149 144 L 316 144 L 316 121" fill="none" stroke="#D4D4D8" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arrow-muted)"/>
+  <rect x="172" y="135" width="120" height="18" rx="4" fill="#FFFFFF"/>
+  <text x="232" y="148" text-anchor="middle" class="font label">초안 보호 · 자동 병합</text>
+
+  <!-- Bottom Row: Supporting Layers -->
+  <rect x="20" y="176" width="258" height="82" rx="12" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1.2"/>
+  <text x="149" y="203" text-anchor="middle" class="font title">로컬 저장 · 초안 보호</text>
+  <text x="149" y="223" text-anchor="middle" class="font sub">localStorage 게스트 · 자동 이전</text>
+  <text x="149" y="241" text-anchor="middle" class="font sub">트랙 초안 충돌 감지 · 조건부 저장</text>
+
+  <rect x="301" y="176" width="258" height="82" rx="12" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1.2"/>
+  <text x="430" y="203" text-anchor="middle" class="font title">시각화 · 공유 엔진</text>
+  <text x="430" y="223" text-anchor="middle" class="font sub">타워 · 책장 · 다중 탑스터 · 계절 결산</text>
+  <text x="430" y="241" text-anchor="middle" class="font sub">PNG · 마크다운 · ZIP 단일 공유 창구</text>
+
+  <rect x="582" y="176" width="258" height="82" rx="12" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1.2"/>
+  <text x="711" y="203" text-anchor="middle" class="font title">빌드 · 검증 파이프라인</text>
+  <text x="711" y="223" text-anchor="middle" class="font sub">sql-rehearsal (PGlite) · build:static</text>
+  <text x="711" y="241" text-anchor="middle" class="font sub">iOS · Android 버전 일치 빌드 게이트</text>
+</svg>
