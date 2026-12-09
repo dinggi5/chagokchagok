@@ -31,7 +31,6 @@
 <p align="center">
   <img src="screenshots/tower.jpg" width="18.8%" alt="음반 타워" />
   <img src="screenshots/shelf.jpg" width="18.8%" alt="앨범 책장" />
-  <img src="screenshots/album.jpg" width="18.8%" alt="앨범 상세와 리뷰" />
   <img src="screenshots/topster.jpg" width="18.8%" alt="다중 탑스터" />
   <img src="screenshots/season.jpg" width="18.8%" alt="계절 결산" />
 </p>
