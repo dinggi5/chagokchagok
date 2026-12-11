@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,92450,t=>{"use strict";t.s(["isAppleCancel",0,function(t){let e=t instanceof Error?t.message:"string"==typeof t?t:String(t);return/cancel|1001/i.test(e)}])}]);
