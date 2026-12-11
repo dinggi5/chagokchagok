@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://apps.apple.com/kr/app/id6787848281"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ko-kr" alt="App Store에서 다운로드" height="44" /></a>&nbsp;
+  <a href="https://dinggi5.github.io/chagokchagok/"><img src=".github/readme/btn-demo.svg" height="44" alt="앱 체험하기" /></a>&nbsp;
   <img src=".github/readme/btn-android.svg" height="44" alt="Android 준비 중" />
 </p>
 
